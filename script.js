@@ -1,11 +1,17 @@
-
-// Cheza Social business website
-
 document.addEventListener("DOMContentLoaded", () => {
-  // Mobile navigation
   const menuToggle = document.getElementById("menuToggle");
   const mainNav = document.getElementById("mainNav");
 
+  // Close the mobile navigation
+  const closeMenu = () => {
+    if (!menuToggle || !mainNav) return;
+
+    mainNav.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+  };
+
+  // Mobile navigation toggle
   if (menuToggle && mainNav) {
     menuToggle.addEventListener("click", () => {
       const isOpen = mainNav.classList.toggle("open");
@@ -17,32 +23,32 @@ document.addEventListener("DOMContentLoaded", () => {
       );
     });
 
+    // Close menu after selecting a navigation link
     mainNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        mainNav.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
-      });
+      link.addEventListener("click", closeMenu);
     });
 
-    // Close navigation when clicking outside it
+    // Close menu when clicking outside it
     document.addEventListener("click", (event) => {
-      const clickedInsideMenu = mainNav.contains(event.target);
-      const clickedToggle = menuToggle.contains(event.target);
-
-      if (!clickedInsideMenu && !clickedToggle) {
-        mainNav.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
+      if (
+        !mainNav.contains(event.target) &&
+        !menuToggle.contains(event.target)
+      ) {
+        closeMenu();
       }
     });
 
     // Close menu with Escape key
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
-        mainNav.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
+        closeMenu();
+      }
+    });
+
+    // Close mobile menu when returning to desktop width
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 820) {
+        closeMenu();
       }
     });
   }
@@ -54,19 +60,20 @@ document.addEventListener("DOMContentLoaded", () => {
     yearElement.textContent = new Date().getFullYear();
   }
 
-  // Business enquiry email
-  const businessEmail = "chezasocial@gmail.com";
+  // Prepare the venue enquiry email
+  const emailLink = document.getElementById("emailLink");
 
-  const subject = encodeURIComponent(
-    "Cheza Social | Venue Partnership Enquiry"
-  );
+  if (emailLink) {
+    const email = "chezasocial@gmail.com";
 
-  const body = encodeURIComponent(
-    `Hello Cheza Social,
+    const subject = encodeURIComponent(
+      "Cheza Social | Venue Partnership Enquiry"
+    );
+
+    const body = encodeURIComponent(
+`Hello Cheza Social,
 
 I am interested in bringing Cheza Social to my venue.
-
-Here are my details:
 
 Business / venue name:
 Type of venue:
@@ -77,12 +84,8 @@ Preferred contact number:
 Please share more information about the platform, subscription and how we can get started.
 
 Thank you.`
-  );
+    );
 
-  const emailLink = document.getElementById("emailLink");
-
-  if (emailLink) {
-    emailLink.href =
-      `mailto:${businessEmail}?subject=${subject}&body=${body}`;
+    emailLink.href = `mailto:${email}?subject=${subject}&body=${body}`;
   }
 });

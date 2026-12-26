@@ -1,12 +1,14 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#252820">
-  <meta name="description" content="Give your guests more reasons to connect. Cheza Social brings interactive games to restaurants, cafés, bars, hotels and social spaces. Scan. Choose. Play.">
-  <title>Cheza Social | Make Room for Good Times</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20251f">
+  <meta name="description" content="Bring interactive digital games to your restaurant, café, bar, hotel or social space. Cheza Social helps guests turn time together into a shared experience.">
+  <meta property="og:title" content="Cheza Social | Make room for good times">
+  <meta property="og:description" content="Scan. Choose. Play. Interactive entertainment for hospitality venues.">
+  <meta property="og:type" content="website">
+  <title>Cheza Social — Make room for good times</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,91 +17,87 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Cheza Social home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Cheza Social home">
       <span class="brand-mark">C<span>.</span></span>
       <span class="brand-name">cheza <strong>social</strong></span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
       <span></span><span></span>
     </button>
 
-    <nav class="main-nav" id="mainNav">
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="#how-it-works">How it works</a>
-      <a href="#games">The games</a>
-      <a href="#for-venues">For venues</a>
+      <a href="#games">Games</a>
+      <a href="#venues">For venues</a>
       <a href="#pricing">Pricing</a>
-      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="home">
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero section-wrap">
       <div class="hero-copy">
-        <span class="eyebrow"><span class="eyebrow-dot"></span> A NEW WAY TO EXPERIENCE YOUR VENUE</span>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> INTERACTIVE ENTERTAINMENT FOR HOSPITALITY</p>
         <h1>Good food brings people in. <em>Good times bring it all together.</em></h1>
-        <p class="hero-description">
-          Give your guests something more to do together. Cheza Social brings easy-to-play digital games to your venue, turning ordinary visits into shared experiences.
-        </p>
+        <p class="hero-description">Give your guests something more to do together. Cheza Social brings easy-to-play digital games to your venue, creating shared moments around the table.</p>
 
         <div class="hero-actions">
-          <a class="button button-dark" href="#contact">Bring Cheza to your venue <span>↗</span></a>
-          <a class="text-link" href="#how-it-works">See how it works <span>↓</span></a>
+          <a class="button button-dark" href="#contact">Bring Cheza to your venue <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
         </div>
 
         <div class="hero-proof">
-          <div class="proof-icon">✳</div>
-          <p><strong>No app download.</strong><br>Just scan, choose and play.</p>
+          <span class="proof-icon" aria-hidden="true">✳</span>
+          <p><strong>No app to download.</strong><br>Guests scan, choose and play on their phones.</p>
         </div>
       </div>
 
       <div class="hero-visual">
         <img
           class="hero-image"
-          src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1400&q=85"
-          alt="Friends enjoying a shared meal and conversation around a restaurant table"
+          src="https://static.wixstatic.com/media/16fdc0_e76348f3b5ce4125b630bc39d5b196e8~mv2.jpeg/v1/fill/w_1200,h_1000,al_c,q_85/16fdc0_e76348f3b5ce4125b630bc39d5b196e8~mv2.jpeg"
+          alt="Black friends sharing a relaxed brunch and conversation at a restaurant"
+          fetchpriority="high"
         >
         <div class="image-note">
-          <span class="note-icon">✦</span>
-          <div>
-            <strong>Make the moment</strong>
-            <span>More memorable.</span>
-          </div>
+          <span class="note-icon" aria-hidden="true">✦</span>
+          <span><strong>Make the moment</strong><small>More memorable.</small></span>
         </div>
-        <div class="hero-sticker">
-          <span>SCAN.</span>
-          <span>CHOOSE.</span>
-          <span>PLAY.</span>
+        <div class="hero-sticker" aria-label="Scan. Choose. Play.">
+          <span>SCAN.</span><span>CHOOSE.</span><span>PLAY.</span>
         </div>
       </div>
     </section>
 
+    <!-- BRAND STATEMENT -->
     <section class="statement-section">
       <div class="statement-inner">
-        <span class="eyebrow eyebrow-light">THE EXPERIENCE MATTERS</span>
+        <p class="eyebrow eyebrow-light">THE EXPERIENCE MATTERS</p>
         <h2>An ordinary visit can become an <em>experience worth remembering.</em></h2>
-        <p>
-          People go out for the food, the atmosphere and the company. Cheza Social adds another reason to enjoy the time they spend together.
-        </p>
+        <p>People go out for the food, the atmosphere and the company. Cheza Social adds another way to enjoy the time they spend together.</p>
       </div>
-      <div class="statement-decoration">✳</div>
+      <span class="statement-decoration" aria-hidden="true">✳</span>
     </section>
 
-    <section class="how-section section-pad" id="how-it-works">
+    <!-- HOW IT WORKS -->
+    <section class="how-section section-wrap section-pad" id="how-it-works">
       <div class="section-heading">
         <div>
-          <span class="eyebrow">SIMPLE BY DESIGN</span>
+          <p class="eyebrow">SIMPLE BY DESIGN</p>
           <h2>Three steps.<br><em>More ways to connect.</em></h2>
         </div>
-        <p>No complicated setup for your guests. No app to install. The games are ready to play on their phones.</p>
+        <p>No complicated setup for your guests. The games open in their phone browser, with no app installation required.</p>
       </div>
 
       <div class="steps-grid">
         <article class="step-card">
-          <div class="step-number">01</div>
+          <span class="step-number">01</span>
           <div class="step-illustration qr-illustration" aria-hidden="true">
             <div class="qr-frame">
               <div class="qr-pattern">
@@ -109,11 +107,11 @@
             <span class="scan-rays">✳</span>
           </div>
           <h3>Scan</h3>
-          <p>Guests scan the Cheza Social QR code displayed on their table or in your venue.</p>
+          <p>Guests scan the Cheza Social QR code displayed on their table or around your venue.</p>
         </article>
 
         <article class="step-card">
-          <div class="step-number">02</div>
+          <span class="step-number">02</span>
           <div class="step-illustration choose-illustration" aria-hidden="true">
             <div class="mini-game-card">
               <span class="mini-game-icon">✦</span>
@@ -124,11 +122,11 @@
             </div>
           </div>
           <h3>Choose</h3>
-          <p>They explore the games and pick something that suits their mood and company.</p>
+          <p>They explore the collection and pick something that suits their mood and company.</p>
         </article>
 
         <article class="step-card">
-          <div class="step-number">03</div>
+          <span class="step-number">03</span>
           <div class="step-illustration play-illustration" aria-hidden="true">
             <div class="phone-mockup">
               <div class="phone-screen">
@@ -141,43 +139,42 @@
             <span class="play-spark">✦</span>
           </div>
           <h3>Play</h3>
-          <p>They play together, laugh, compete and make the most of their time at your venue.</p>
+          <p>They play together, laugh, compete and make more of their time at your venue.</p>
         </article>
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
     <section class="experience-section">
       <div class="experience-image">
         <img
-          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85"
-          alt="A group of friends spending time together and enjoying each other's company"
+          src="https://nikokadi.com/cdn/shop/files/Niko_kadi_experience.png?v=1769415747&width=1600"
+          alt="Black friends laughing and playing a tabletop game together"
           loading="lazy"
         >
       </div>
+
       <div class="experience-copy">
-        <span class="eyebrow">NOT JUST ANOTHER QR CODE</span>
+        <p class="eyebrow">NOT JUST ANOTHER QR CODE</p>
         <h2>It's not about filling time. It's about making <em>time together count.</em></h2>
-        <p>
-          A first date. A catch-up with friends. A family outing. A group of colleagues unwinding after work.
-        </p>
-        <p>
-          Different occasions call for different kinds of fun. Cheza Social gives guests a collection of games they can enjoy in the moment, right from their phones.
-        </p>
-        <a class="text-link" href="#games">Explore the games <span>↗</span></a>
+        <p>A first date. A catch-up with friends. A family outing. A group of colleagues unwinding after work.</p>
+        <p>Different occasions call for different kinds of fun. Cheza Social gives guests a collection of games they can enjoy in the moment, right from their phones.</p>
+        <a class="text-link" href="#games">Explore the games <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
-    <section class="games-section section-pad" id="games">
+    <!-- GAMES -->
+    <section class="games-section section-wrap section-pad" id="games">
       <div class="section-heading games-heading">
         <div>
-          <span class="eyebrow">PICK YOUR KIND OF FUN</span>
+          <p class="eyebrow">PICK YOUR KIND OF FUN</p>
           <h2>Something for <em>every kind of table.</em></h2>
         </div>
         <p>From friendly competition to conversation starters, there's a game for different moods and moments.</p>
       </div>
 
       <div class="games-grid">
-        <article class="game-card game-mystery">
+        <article class="game-card">
           <div class="game-art mystery-art">
             <span class="art-kicker">WHO DID IT?</span>
             <span class="art-symbol">?</span>
@@ -185,13 +182,13 @@
           </div>
           <div class="game-info">
             <div><span class="game-type">TEAMWORK · STORYTELLING</span><h3>Murder Mystery</h3></div>
-            <a href="https://murder-mystery-games-ke.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Try Murder Mystery">↗</a>
+            <a href="https://murder-mystery-games-ke.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Murder Mystery">↗</a>
           </div>
           <p>Piece together clues, question the story and solve the mystery as a group.</p>
           <a class="game-demo-link" href="https://murder-mystery-games-ke.vercel.app/" target="_blank" rel="noopener noreferrer">Try the game <span>↗</span></a>
         </article>
 
-        <article class="game-card game-trivia">
+        <article class="game-card">
           <div class="game-art trivia-art">
             <span class="art-kicker">THINK YOU KNOW IT ALL?</span>
             <span class="trivia-letters">A B C</span>
@@ -199,13 +196,13 @@
           </div>
           <div class="game-info">
             <div><span class="game-type">KNOWLEDGE · COMPETITION</span><h3>Trivia</h3></div>
-            <a href="https://cheza-social.vercel.app/games/trivia" target="_blank" rel="noopener noreferrer" aria-label="Try Trivia">↗</a>
+            <a href="https://cheza-social.vercel.app/games/trivia" target="_blank" rel="noopener noreferrer" aria-label="Open Trivia">↗</a>
           </div>
           <p>Challenge your table with questions across different topics and difficulty levels.</p>
           <a class="game-demo-link" href="https://cheza-social.vercel.app/games/trivia" target="_blank" rel="noopener noreferrer">Try the game <span>↗</span></a>
         </article>
 
-        <article class="game-card game-guess">
+        <article class="game-card">
           <div class="game-art guess-art">
             <span class="art-kicker">DESCRIBE IT. GUESS IT.</span>
             <span class="guess-symbol">?!</span>
@@ -213,13 +210,13 @@
           </div>
           <div class="game-info">
             <div><span class="game-type">QUICK THINKING · LAUGHTER</span><h3>Guess What?</h3></div>
-            <a href="https://cheza-social.vercel.app/games/guess-what" target="_blank" rel="noopener noreferrer" aria-label="Try Guess What">↗</a>
+            <a href="https://cheza-social.vercel.app/games/guess-what" target="_blank" rel="noopener noreferrer" aria-label="Open Guess What">↗</a>
           </div>
           <p>Describe the word without saying it. Can your teammates guess before time runs out?</p>
           <a class="game-demo-link" href="https://cheza-social.vercel.app/games/guess-what" target="_blank" rel="noopener noreferrer">Try the game <span>↗</span></a>
         </article>
 
-        <article class="game-card game-between">
+        <article class="game-card">
           <div class="game-art between-art">
             <span class="art-kicker">LET'S GET TALKING</span>
             <span class="between-symbol">♡</span>
@@ -227,31 +224,31 @@
           </div>
           <div class="game-info">
             <div><span class="game-type">CONVERSATION · CONNECTION</span><h3>Between Us</h3></div>
-            <a href="https://cheza-social.vercel.app/games/between-us" target="_blank" rel="noopener noreferrer" aria-label="Try Between Us">↗</a>
+            <a href="https://cheza-social.vercel.app/games/between-us" target="_blank" rel="noopener noreferrer" aria-label="Open Between Us">↗</a>
           </div>
           <p>Thoughtful, funny and unexpected questions for dates, friends and groups.</p>
           <a class="game-demo-link" href="https://cheza-social.vercel.app/games/between-us" target="_blank" rel="noopener noreferrer">Try the game <span>↗</span></a>
         </article>
 
-        <article class="game-card game-sudoku">
+        <article class="game-card">
           <div class="game-art sudoku-art">
             <span class="art-kicker">A LITTLE BRAIN BREAK</span>
             <div class="sudoku-board" aria-hidden="true">
-              <span>4</span><span> </span><span>8</span>
-              <span> </span><span>2</span><span> </span>
-              <span>7</span><span> </span><span>1</span>
+              <span>4</span><span></span><span>8</span>
+              <span></span><span>2</span><span></span>
+              <span>7</span><span></span><span>1</span>
             </div>
             <span class="art-caption">FIND YOUR FOCUS.</span>
           </div>
           <div class="game-info">
             <div><span class="game-type">PUZZLE · FOCUS</span><h3>Sudoku</h3></div>
-            <a href="https://cheza-social.vercel.app/games/sudoku" target="_blank" rel="noopener noreferrer" aria-label="Try Sudoku">↗</a>
+            <a href="https://cheza-social.vercel.app/games/sudoku" target="_blank" rel="noopener noreferrer" aria-label="Open Sudoku">↗</a>
           </div>
           <p>Take a moment for a classic number puzzle with different difficulty levels.</p>
           <a class="game-demo-link" href="https://cheza-social.vercel.app/games/sudoku" target="_blank" rel="noopener noreferrer">Try the game <span>↗</span></a>
         </article>
 
-        <article class="game-card game-words">
+        <article class="game-card">
           <div class="game-art words-art">
             <span class="art-kicker">UNSCRAMBLE YOUR THINKING</span>
             <div class="word-tiles" aria-hidden="true">
@@ -261,39 +258,39 @@
           </div>
           <div class="game-info">
             <div><span class="game-type">WORDPLAY · QUICK THINKING</span><h3>Word Scramble</h3></div>
-            <a href="https://cheza-social.vercel.app/games/word-scramble" target="_blank" rel="noopener noreferrer" aria-label="Try Word Scramble">↗</a>
+            <a href="https://cheza-social.vercel.app/games/word-scramble" target="_blank" rel="noopener noreferrer" aria-label="Open Word Scramble">↗</a>
           </div>
           <p>Rearrange the letters, spot the word and see how quickly you can solve it.</p>
           <a class="game-demo-link" href="https://cheza-social.vercel.app/games/word-scramble" target="_blank" rel="noopener noreferrer">Try the game <span>↗</span></a>
         </article>
       </div>
 
-      <div class="games-footnote">
-        <span>✳</span>
-        <p>And this is just the beginning. New games and categories will be introduced over time.</p>
-      </div>
+      <p class="games-footnote"><span aria-hidden="true">✳</span> The collection will continue to grow with new games and categories.</p>
     </section>
 
-    <section class="venue-section section-pad" id="for-venues">
-      <div class="venue-top">
-        <span class="eyebrow eyebrow-light">A SMALL ADDITION. A DIFFERENT EXPERIENCE.</span>
+    <!-- VENUE BENEFITS -->
+    <section class="venue-section section-pad" id="venues">
+      <div class="venue-top section-wrap">
+        <p class="eyebrow eyebrow-light">A SMALL ADDITION. A DIFFERENT EXPERIENCE.</p>
         <h2>Give your venue <em>another reason to stand out.</em></h2>
         <p>Cheza Social is designed to fit naturally into the hospitality experience you already offer.</p>
       </div>
 
-      <div class="venue-grid">
+      <div class="venue-grid section-wrap">
         <article class="venue-benefit">
           <span class="benefit-number">01</span>
           <span class="benefit-icon">✳</span>
           <h3>Offer something different</h3>
           <p>Add interactive entertainment that gives guests another way to enjoy your space.</p>
         </article>
+
         <article class="venue-benefit">
           <span class="benefit-number">02</span>
           <span class="benefit-icon">♡</span>
           <h3>Make connection part of the experience</h3>
           <p>Give friends, couples and groups a shared activity to enjoy around the table.</p>
         </article>
+
         <article class="venue-benefit">
           <span class="benefit-number">03</span>
           <span class="benefit-icon">↗</span>
@@ -303,82 +300,91 @@
       </div>
     </section>
 
-    <section class="insights-section">
+    <!-- ACTIVITY REPORTING -->
+    <section class="insights-section section-wrap">
       <div class="insights-copy">
-        <span class="eyebrow">MORE THAN A QR SCAN</span>
+        <p class="eyebrow">MORE THAN A QR SCAN</p>
         <h2>See how guests are <em>engaging.</em></h2>
-        <p>
-          Cheza Social is built to track game activity, not just QR scans. Venue partners can receive monthly reports showing how many times games were played at their location.
-        </p>
-        <p>
-          It's a practical way to understand which experiences guests are choosing and how the platform is being used.
-        </p>
+        <p>Cheza Social is built to track game activity, not just QR scans. Venue partners can receive monthly reports showing how many times games were played at their location.</p>
+        <p>It's a practical way to understand which experiences guests are choosing and how the platform is being used.</p>
       </div>
+
       <div class="insights-visual" aria-label="Illustrative monthly game activity report">
         <div class="report-card">
           <div class="report-header">
             <div><span class="report-label">CHEZA SOCIAL</span><strong>Monthly activity</strong></div>
             <span class="report-period">VENUE INSIGHTS</span>
           </div>
+
           <div class="report-stat">
             <span>GAME PLAYS</span>
             <strong>Activity<br>overview</strong>
             <small>Illustrative reporting preview</small>
           </div>
+
           <div class="report-bars">
             <div><span class="bar bar-one"></span><small>Trivia</small></div>
             <div><span class="bar bar-two"></span><small>Between Us</small></div>
             <div><span class="bar bar-three"></span><small>Guess What?</small></div>
             <div><span class="bar bar-four"></span><small>Other games</small></div>
           </div>
+
           <p class="report-disclaimer">Illustrative layout. Actual reports reflect recorded venue activity.</p>
         </div>
-        <span class="insights-spark">✳</span>
+        <span class="insights-spark" aria-hidden="true">✳</span>
       </div>
     </section>
 
-    <section class="pricing-section section-pad" id="pricing">
+    <!-- PRICING -->
+    <section class="pricing-section section-wrap section-pad" id="pricing">
       <div class="pricing-intro">
-        <span class="eyebrow">STRAIGHTFORWARD PARTNERSHIP</span>
+        <p class="eyebrow">STRAIGHTFORWARD PARTNERSHIP</p>
         <h2>One simple subscription.<br><em>A whole lot of play.</em></h2>
-        <p>Bring Cheza Social into your venue with a simple monthly subscription.</p>
+        <p>Bring Cheza Social into your venue with a straightforward monthly subscription.</p>
       </div>
 
       <div class="price-card">
         <div class="price-topline">
           <span>CHEZA SOCIAL FOR VENUES</span>
-          <span class="price-spark">✳</span>
+          <span class="price-spark" aria-hidden="true">✳</span>
         </div>
+
         <div class="price-amount">
           <span class="currency">KES</span>
           <strong>2,000</strong>
           <span class="per-month">/ month</span>
         </div>
-        <p class="price-description">Everything you need to bring interactive digital entertainment to your guests.</p>
+
+        <p class="price-description">A simple way to add interactive digital entertainment to your guest experience.</p>
         <div class="price-divider"></div>
+
         <ul class="price-features">
-          <li><span>✓</span> Access to the Cheza Social game collection</li>
-          <li><span>✓</span> QR-based access for your guests</li>
-          <li><span>✓</span> Games playable on guests' phones</li>
-          <li><span>✓</span> Monthly game activity insights</li>
-          <li><span>✓</span> New games and experiences as they are added</li>
+          <li>Access to the Cheza Social game collection</li>
+          <li>QR-based access for your guests</li>
+          <li>Games playable on guests' phones</li>
+          <li>Monthly game activity insights</li>
+          <li>New games and experiences as they are added</li>
         </ul>
-        <a class="button button-terracotta" href="#contact">Enquire about partnering <span>↗</span></a>
+
+        <a class="button button-terracotta button-full" href="#contact">Enquire about partnering <span aria-hidden="true">↗</span></a>
         <p class="price-note">One subscription per participating venue. Get in touch to discuss your setup.</p>
       </div>
     </section>
 
+    <!-- WHO IT IS FOR -->
     <section class="audience-section">
       <div class="audience-image">
         <img
-          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
-          alt="Warm, welcoming restaurant interior ready for guests"
+          src="https://rocomamas.com/_ipx/w_1800%26f_jpeg/img/home/memories.jpg"
+          alt="Guests enjoying food and conversation in a lively restaurant"
           loading="lazy"
         >
       </div>
+
       <div class="audience-copy">
-        <span class="eyebrow">MADE FOR HOSPITALITY</span>
+        <p class="eyebrow">MADE FOR HOSPITALITY</p>
         <h2>Where people gather, <em>Cheza belongs.</em></h2>
+
         <div class="audience-tags">
           <span>Restaurants</span>
           <span>Cafés</span>
@@ -387,25 +393,26 @@
           <span>Lounges</span>
           <span>Social spaces</span>
         </div>
+
         <p>Whether you welcome couples, friends, families or groups, Cheza Social adds another layer to the experience you create.</p>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="contact-section section-pad" id="contact">
-      <div class="contact-decoration">✳</div>
-      <span class="eyebrow eyebrow-light">LET'S MAKE ROOM FOR GOOD TIMES</span>
+      <span class="contact-decoration" aria-hidden="true">✳</span>
+      <p class="eyebrow eyebrow-light">LET'S MAKE ROOM FOR GOOD TIMES</p>
       <h2>Your venue.<br><em>More good times.</em></h2>
       <p>Interested in bringing Cheza Social to your business? Tell us a little about your venue and let's start a conversation.</p>
-      <a class="button button-light" id="emailLink" href="mailto:chezasocial@gmail.com">
-        Email Cheza Social <span>↗</span>
-      </a>
+      <a class="button button-light" id="emailLink" href="mailto:chezasocial@gmail.com">Email Cheza Social <span aria-hidden="true">↗</span></a>
       <p class="contact-email">chezasocial@gmail.com</p>
       <p class="contact-note">Restaurants · Cafés · Bars · Hotels · Social spaces</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="#home">
+  <!-- FOOTER -->
+  <footer class="site-footer section-wrap">
+    <a class="brand footer-brand" href="#top">
       <span class="brand-mark">C<span>.</span></span>
       <span class="brand-name">cheza <strong>social</strong></span>
     </a>
