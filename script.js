@@ -59,33 +59,4 @@ document.addEventListener("DOMContentLoaded", () => {
   if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
   }
-
-  // Prepare the venue enquiry email
-  const emailLink = document.getElementById("emailLink");
-
-  if (emailLink) {
-    const email = "chezasocial@gmail.com";
-
-    const subject = encodeURIComponent(
-      "Cheza Social | Venue Partnership Enquiry"
-    );
-
-    const body = encodeURIComponent(
-`Hello Cheza Social,
-
-I am interested in bringing Cheza Social to my venue.
-
-Business / venue name:
-Type of venue:
-Location:
-Contact person:
-Preferred contact number:
-
-Please share more information about the platform, subscription and how we can get started.
-
-Thank you.`
-    );
-
-    emailLink.href = `mailto:${email}?subject=${subject}&body=${body}`;
-  }
 });
