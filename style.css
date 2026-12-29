@@ -2104,3 +2104,9 @@ button {
     min-height: 2.4em;
   }
 }
+
+/* Solid backgrounds: no large faded icons */
+.statement-decoration,
+.contact-decoration {
+  display: none;
+}
